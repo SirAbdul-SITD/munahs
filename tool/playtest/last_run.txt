@@ -1,0 +1,29 @@
+PASS  home shows Start
+PASS  home shows Music switch
+PASS  home shows Sound switch
+PASS  home shows Best score: 0
+PASS  switches turn off
+PASS  switches stay off after reload
+PASS  switches turn back on
+PASS  play screen shows Score 0
+PASS  how-to-play hint shows before first move
+PASS  letter tiles are labelled
+PASS  Pause button is labelled
+PASS  solving words raises the score  (6 words, score 380)
+PASS  hint disappears after the first move
+PASS  pause panel opens
+PASS  tiles are blocked while paused
+PASS  resume closes the panel
+PASS  nothing moves while paused  (3 s paused: frames identical, heat 5% -> 7% incl. click latency)
+PASS  pot heats again after resume  (heat 7->12)
+PASS  game-over panel appears
+PASS  new best line shows
+PASS  saved best equals final score  (stored 380, final 380)
+PASS  Play again and Main menu buttons
+PASS  play again starts at Score 0
+PASS  hint shows again on a new run
+PASS  main menu shows the new best
+PASS  best score survives reload
+PASS  no console errors
+
+27/27 checks passed

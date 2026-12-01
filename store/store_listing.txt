@@ -1,0 +1,48 @@
+APP NAME (max 30 characters)
+Whiskword
+
+PACKAGE NAME (BUNDLE ID)
+com.whiskword.whiskword
+
+PRIVACY POLICY URL
+https://designs.name.ng/whiskword/privacy_policy.html
+
+SHORT DESCRIPTION (max 80 characters)
+Unscramble kitchen words and ingredients before the pot boils over!
+
+FULL DESCRIPTION
+The pot is on the stove and the letters are all mixed up. Whiskword is a fast, cosy word puzzle about the things you find in a kitchen: fruit, vegetables, spices, bakery treats, dairy, pantry staples, tools and appliances.
+
+Each round serves a scrambled word with a shelf clue, such as "Fruit, 5 letters". Tap the letter tiles in order to spell it. Every word you solve cools the pot and adds to your score. Use Undo, Shuffle, or a Hint when you are stuck, but a hint costs time and halves the points for that word.
+
+The heat keeps rising. Words grow from three letters to eight, the pot heats faster with every dish, and wrong guesses spill precious time. Keep a clean streak for bonus points and see how long you can keep the kitchen from boiling over.
+
+HOW TO PLAY
+- Read the shelf clue and the number of letters.
+- Tap the scrambled tiles in order to spell the kitchen word.
+- Solve words to cool the pot and earn points; longer words earn more.
+- A wrong word spills: the slots clear and you lose a few seconds.
+- Use Undo, Shuffle or Hint (costs time, half points) when stuck.
+- The run ends when the pot boils over. Beat your best score!
+
+FEATURES
+- 260+ hand-checked kitchen and ingredient words
+- Eight shelves of clues, from Fruit to Kitchen tool
+- Rising difficulty: longer words and a hotter pot as you go
+- Streak bonus for solving words without slips
+- Undo, Shuffle and Hint helpers
+- Animated bubbling pot that shows the heat at a glance
+- Pause any time; nothing moves while paused
+- Best score saved on your device
+- Original music and sound effects, each with its own switch
+- Screen reader labels on every control
+- Offline, no ads, no account needed
+
+CATEGORY
+Games > Word
+
+CONTENT RATING
+Everyone
+
+TAGS
+word game, word puzzle, anagram, unscramble, kitchen, cooking, food words, brain game, offline game, casual

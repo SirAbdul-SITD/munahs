@@ -1,0 +1,1069 @@
+{
+ "source": "Princeton WordNet 3.0 + wordfreq, hand reviewed",
+ "words": [
+  {
+   "word": "ALMOND",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "ANISE",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "APPLE",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "APRICOT",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "APRON",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "AVOCADO",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "BAGEL",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "BAGUETTE",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "BANANA",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "BARLEY",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "BASIL",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "BASIN",
+   "shelf": "Kitchen fixture"
+  },
+  {
+   "word": "BEAN",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "BEET",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "BEETROOT",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "BERRY",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "BISCUIT",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "BLENDER",
+   "shelf": "Kitchen fixture"
+  },
+  {
+   "word": "BOWL",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "BREAD",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "BRIOCHE",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "BROCCOLI",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "BROWNIE",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "BUN",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "BUTTER",
+   "shelf": "Dairy"
+  },
+  {
+   "word": "CABBAGE",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "CAKE",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "CAPER",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "CARAWAY",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "CARDAMOM",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "CARROT",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "CASHEW",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "CASSAVA",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "CAYENNE",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "CELERY",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "CEREAL",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "CHARD",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "CHEDDAR",
+   "shelf": "Dairy"
+  },
+  {
+   "word": "CHEESE",
+   "shelf": "Dairy"
+  },
+  {
+   "word": "CHERRY",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "CHESTNUT",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "CHICKPEA",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "CHILI",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "CHIPOTLE",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "CHIVES",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "CHOPPER",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "CHUTNEY",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "CILANTRO",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "CINNAMON",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "CITRUS",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "CLEAVER",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "CLOVE",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "COCONUT",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "COOKER",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "COOKIE",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "COOKWARE",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "COOLER",
+   "shelf": "Kitchen fixture"
+  },
+  {
+   "word": "CORN",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "COUSCOUS",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "CRACKER",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "CREAM",
+   "shelf": "Dairy"
+  },
+  {
+   "word": "CREPE",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "CRESS",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "CROCK",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "CROCKERY",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "CUCUMBER",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "CUMIN",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "CUP",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "CUPBOARD",
+   "shelf": "Kitchen fixture"
+  },
+  {
+   "word": "CUPCAKE",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "CURD",
+   "shelf": "Dairy"
+  },
+  {
+   "word": "CURRANT",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "CUTLERY",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "DATE",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "DILL",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "DIP",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "DISH",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "DONUT",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "DOUGHNUT",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "DRESSING",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "DUMPLING",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "DURIAN",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "EGG",
+   "shelf": "Dairy"
+  },
+  {
+   "word": "EGGPLANT",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "FENNEL",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "FIG",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "FLOUR",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "FORK",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "FREEZER",
+   "shelf": "Kitchen fixture"
+  },
+  {
+   "word": "FRIDGE",
+   "shelf": "Kitchen fixture"
+  },
+  {
+   "word": "FUNNEL",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "GARLIC",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "GHEE",
+   "shelf": "Dairy"
+  },
+  {
+   "word": "GINGER",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "GLASS",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "GNOCCHI",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "GRAIN",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "GRAPE",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "GRATER",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "GRAVY",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "GREENS",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "GRIDDLE",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "GUAVA",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "HAZELNUT",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "HONEY",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "HONEYDEW",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "HUMMUS",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "JALAPENO",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "JAR",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "JUG",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "JUICER",
+   "shelf": "Kitchen fixture"
+  },
+  {
+   "word": "KALE",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "KETCHUP",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "KETTLE",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "KIWI",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "KNIFE",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "LADLE",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "LARDER",
+   "shelf": "Kitchen fixture"
+  },
+  {
+   "word": "LASAGNA",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "LEEK",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "LEGUME",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "LEMON",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "LENTIL",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "LETTUCE",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "LIME",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "LOAF",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "MACARONI",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "MAIZE",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "MANDARIN",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "MANGO",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "MARINADE",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "MARINARA",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "MELON",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "MILK",
+   "shelf": "Dairy"
+  },
+  {
+   "word": "MILLET",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "MINT",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "MISO",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "MIXER",
+   "shelf": "Kitchen fixture"
+  },
+  {
+   "word": "MOLASSES",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "MORTAR",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "MUFFIN",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "MUG",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "MULBERRY",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "MUSHROOM",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "MUSTARD",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "NAAN",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "NAPKIN",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "NOODLE",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "NUTMEG",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "OAT",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "OIL",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "OKRA",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "OLIVE",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "ONION",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "ORANGE",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "OREGANO",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "OVEN",
+   "shelf": "Kitchen fixture"
+  },
+  {
+   "word": "PAN",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "PANCAKE",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "PANTRY",
+   "shelf": "Kitchen fixture"
+  },
+  {
+   "word": "PAPAYA",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "PAPRIKA",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "PARSLEY",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "PARSNIP",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "PASTA",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "PASTRY",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "PASTY",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "PEA",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "PEACH",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "PEANUT",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "PEAR",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "PECAN",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "PENNE",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "PEPPER",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "PESTLE",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "PESTO",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "PICKLE",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "PIE",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "PITA",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "PLANTAIN",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "PLATE",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "PLATTER",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "PLUM",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "POPCORN",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "POT",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "POTATO",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "PRETZEL",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "PRUNE",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "PUMPKIN",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "QUICHE",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "QUINCE",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "RADISH",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "RAISIN",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "RAVIOLI",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "RELISH",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "RHUBARB",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "RICE",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "RICOTTA",
+   "shelf": "Dairy"
+  },
+  {
+   "word": "ROASTER",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "ROLL",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "ROMAINE",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "ROSEMARY",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "RUSK",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "RYE",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "SAFFRON",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "SAGE",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "SALSA",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "SALT",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "SAUCE",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "SAUCEPAN",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "SAUCER",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "SCONE",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "SCOOP",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "SIEVE",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "SINK",
+   "shelf": "Kitchen fixture"
+  },
+  {
+   "word": "SKILLET",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "SKIMMER",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "SLICER",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "SORREL",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "SOY",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "SOYBEAN",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "SPATULA",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "SPINACH",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "SPOON",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "SPROUT",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "SPUD",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "SQUASH",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "STEAMER",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "STOVE",
+   "shelf": "Kitchen fixture"
+  },
+  {
+   "word": "STRAINER",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "SUGAR",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "SULTANA",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "SYRUP",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "TAMARIND",
+   "shelf": "Fruit"
+  },
+  {
+   "word": "TARO",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "TARRAGON",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "TART",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "TEA",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "TEACUP",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "TEAPOT",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "TEASPOON",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "THYME",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "TOAST",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "TOASTER",
+   "shelf": "Kitchen fixture"
+  },
+  {
+   "word": "TOMATO",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "TONGS",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "TORTILLA",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "TRAY",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "TREACLE",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "TRUFFLE",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "TURMERIC",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "TURNIP",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "VANILLA",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "VINEGAR",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "WAFER",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "WAFFLE",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "WALNUT",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "WASABI",
+   "shelf": "Herb or spice"
+  },
+  {
+   "word": "WHEAT",
+   "shelf": "Pantry staple"
+  },
+  {
+   "word": "WHEY",
+   "shelf": "Dairy"
+  },
+  {
+   "word": "WHISK",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "WOK",
+   "shelf": "Kitchen tool"
+  },
+  {
+   "word": "YAM",
+   "shelf": "Vegetable"
+  },
+  {
+   "word": "YEAST",
+   "shelf": "Bakery"
+  },
+  {
+   "word": "YOGURT",
+   "shelf": "Dairy"
+  },
+  {
+   "word": "ZUCCHINI",
+   "shelf": "Vegetable"
+  }
+ ]
+}
